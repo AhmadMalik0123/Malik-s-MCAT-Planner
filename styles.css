@@ -357,6 +357,11 @@ textarea { resize: vertical; }
 .review-meta span { padding: 2px 8px; border-radius: 6px; background: var(--panel-2); border: 1px solid var(--line); }
 .review-item p { margin-top: 9px; font-size: 13px; color: var(--ink-2); }
 .review-item p strong { color: var(--ink); }
+.review-actions { display: flex; gap: 16px; margin-top: 8px; }
+.review-edited { font-size: 11px !important; color: var(--muted) !important; }
+.review-item--editing { border-left-color: var(--cyan); }
+.review-form--edit { margin-top: 0; }
+.review-edit-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
 /* ---------- misc ---------- */
 .toast { position: fixed; left: 50%; bottom: 24px; z-index: 50; padding: 12px 18px; border-radius: 12px; border: 1px solid rgb(var(--a3) / .45); background: rgb(var(--panel-rgb) / .92); backdrop-filter: blur(12px); color: var(--ink); font-weight: 600; box-shadow: var(--shadow), 0 0 30px rgb(var(--a2) / .25); width: max-content; max-width: calc(100vw - 32px); text-align: center; opacity: 0; transform: translate(-50%, 12px); transition: .25s cubic-bezier(.2, .7, .2, 1); pointer-events: none; }
